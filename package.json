@@ -1,0 +1,15 @@
+{
+  "name": "yb-store-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YB STORE - real Kick OAuth login + live watch-points + orders, on Netlify Functions",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  },
+  "devDependencies": {
+    "netlify-cli": "^18.0.0"
+  }
+}
